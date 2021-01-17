@@ -1,10 +1,10 @@
-Gets n-bit [parity]. [:newspaper:] [:blue_book:]
+Get n-bit [parity]. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
 <br>
 
 ```elm
-parity(x, [n]);
+parity x n
 -- x: an Int
 -- n: number of bits (1)
 ```
@@ -12,16 +12,16 @@ parity(x, [n]);
 ```elm
 import Bit exposing (..)
 
-parity(7);
+parity 7 1
 -- 1 (1,1,1 => 1)
 
-parity(5);
+parity 5 1
 -- 0 (1,0,1 => 0)
 
-parity(8, 2);
+parity 8 2
 -- 2 (10,00 => 10)
 
-parity(63, 4);
+parity 63 4
 -- 12 (11,1111 => 1100)
 ```
 

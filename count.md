@@ -1,4 +1,4 @@
-Counts bits set. [:newspaper:] [:blue_book:]
+Count bits set. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
 <br>

@@ -1,10 +1,10 @@
-Rotates bits. [:newspaper:] [:blue_book:]
+Rotate bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
 <br>
 
 ```elm
-rotate(x, [n]);
+rotate x n
 -- x: an Int
 -- n: rotate amount (+ve: left, -ve: right)
 ```
@@ -12,10 +12,10 @@ rotate(x, [n]);
 ```elm
 import Bit exposing (..)
 
-rotate(0x11112222, 4);
+rotate 0x11112222 4
 -- 286401057 (0x11122221)
 
-rotate(0x11112222, -4);
+rotate 0x11112222 -4
 -- 554766882 (0x21111222)
 ```
 

@@ -1,11 +1,11 @@
-Sets a  [:newspaper:] [:blue_book:]
+Set a bit. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
 <br>
 
 ```elm
-set(x, i, [f]);
+set x i f
 -- x: an Int
 -- i: bit index
 -- f: bit value (1)
@@ -14,13 +14,13 @@ set(x, i, [f]);
 ```elm
 import Bit exposing (..)
 
-set(6, 0, 1);
+set 6 0 1
 -- 7 (110,0,1 => 111)
 
-set(6, 2, 1);
+set 6 2 1
 -- 6 (110,2,1 => 110)
 
-set(6, 2, 0);
+set 6 2 0
 -- 2 (110,2,0 => 010)
 ```
 

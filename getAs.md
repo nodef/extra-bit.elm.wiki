@@ -1,11 +1,11 @@
-Gets bits as per mask. [:newspaper:] [:blue_book:]
+Get bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
 <br>
 
 ```elm
-getAs(x, m);
+getAs x m
 -- x: an Int
 -- m: bit mask
 ```
@@ -13,13 +13,13 @@ getAs(x, m);
 ```elm
 import Bit exposing (..)
 
-getAs(6, 4);
+getAs 6 4
 -- 4 (110,100 => 100)
 
-getAs(6, 7);
+getAs 6 7
 -- 6 (110,111 => 110)
 
-getAs(6, 5);
+getAs 6 5
 -- 4 (110,101 => 100)
 ```
 

@@ -1,23 +1,23 @@
-Reverses all bits. [:newspaper:] [:blue_book:]
+Reverse all bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
 <br>
 
 ```elm
-reverse(x);
+reverse x
 -- x: an Int
 ```
 
 ```elm
 import Bit exposing (..)
 
-reverse(0xFFFF0000);
+reverse 0xFFFF0000
 -- 65535 (0x0000FFFF)
 
-reverse(0x00AABBCC);
+reverse 0x00AABBCC
 -- 870143232 (0x33DD5500)
 
-reverse(0x1234);
+reverse 0x1234
 -- 742916096 (0x2C480000)
 ```
 

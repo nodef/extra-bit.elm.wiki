@@ -1,11 +1,11 @@
-Sets bits as per mask. [:newspaper:] [:blue_book:]
+Set bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
 <br>
 
 ```elm
-setAs(x, m, [f]);
+setAs x m f
 -- x: an Int
 -- m: bit mask
 -- f: bit value (1)
@@ -14,13 +14,13 @@ setAs(x, m, [f]);
 ```elm
 import Bit exposing (..)
 
-setAs(8, 2, 1);
+setAs 8 2 1
 -- 10 (0x8 set 0x2 => 0xA)
 
-setAs(15, 3, 0);
+setAs 15 3 0
 -- 12 (0xF clear 0x3 => 0xC)
 
-setAs(0x1234, 0x430, 1);
+setAs 0x1234 0x430 1
 -- 5684 (0x1234 set 0x430 => 0x1634)
 ```
 

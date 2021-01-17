@@ -1,11 +1,11 @@
-Toggles bits as per mask. [:newspaper:] [:blue_book:]
+Toggle bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
 <br>
 
 ```elm
-toggleAs(x, m);
+toggleAs x m
 -- x: an Int
 -- m: bit mask
 ```
@@ -13,13 +13,13 @@ toggleAs(x, m);
 ```elm
 import Bit exposing (..)
 
-toggleAs(6, 1);
+toggleAs 6 1
 -- 7 (110,000 => 111)
 
-toggleAs(6, 7);
+toggleAs 6 7
 -- 1 (110,111 => 001)
 
-toggleAs(6, 3);
+toggleAs 6 3
 -- 5 (110,011 => 101)
 ```
 

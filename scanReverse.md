@@ -1,23 +1,23 @@
-Gets index of first set bit from MSB. [:newspaper:] [:blue_book:]
+Get index of first set bit from MSB. [:newspaper:] [:blue_book:]
 > Alternatives: [scan], [scanReverse].
 
 <br>
 
 ```elm
-scanReverse(x);
+scanReverse x
 -- x: an Int
 ```
 
 ```elm
 import Bit exposing (..)
 
-scanReverse(13);
+scanReverse 13
 -- 3 (1101 => 3)
 
-scanReverse(5);
+scanReverse 5
 -- 2 (101 => 2)
 
-scanReverse(1);
+scanReverse 1
 -- 0 (1 => 0)
 ```
 

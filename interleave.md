@@ -1,25 +1,25 @@
-Interleaves bits of two int16s. [:newspaper:] [:blue_book:]
+Interleave bits of two Int16s. [:newspaper:] [:blue_book:]
 > Similar: [merge], [interleave].
 
 <br>
 
 ```elm
-interleave(x, y);
--- x: first int16
--- y: second int16
+interleave x y
+-- x: first Int16
+-- y: second Int16
 -- --> Int
 ```
 
 ```elm
 import Bit exposing (..)
 
-interleave(0x0000, 0xFFFF);
+interleave 0x0000 0xFFFF
 -- 1431655765 (0x55555555)
 
-interleave(0x1234, 0x1234);
+interleave 0x1234 0x1234
 -- 51121968 (0x030C0F30)
 
-interleave(0x1234, 0x4321);
+interleave 0x1234 0x4321
 -- 302845473 (0x120D0E21)
 ```
 

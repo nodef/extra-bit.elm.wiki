@@ -1,11 +1,11 @@
-Toggles a  [:newspaper:] [:blue_book:]
+Toggle a bit. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
 <br>
 
 ```elm
-toggle(x, i);
+toggle x i
 -- x: an Int
 -- i: bit index
 ```
@@ -13,13 +13,13 @@ toggle(x, i);
 ```elm
 import Bit exposing (..)
 
-toggle(6, 0);
+toggle 6 0
 -- 7 (110,0 => 111)
 
-toggle(6, 1);
+toggle 6 1
 -- 4 (110,1 => 100)
 
-toggle(6, 2);
+toggle 6 2
 -- 2 (110,2 => 010)
 ```
 

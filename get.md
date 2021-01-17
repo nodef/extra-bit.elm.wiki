@@ -1,11 +1,11 @@
-Gets a  [:newspaper:] [:blue_book:]
+Get a bit. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
 <br>
 
 ```elm
-get(x, i);
+get x i
 -- x: an Int
 -- i: bit index
 ```
@@ -13,13 +13,13 @@ get(x, i);
 ```elm
 import Bit exposing (..)
 
-get(6, 0);
+get 6 0
 -- 0 (110,0 => 0)
 
-get(6, 1);
+get 6 1
 -- 1 (110,1 => 1)
 
-get(6, 2);
+get 6 2
 -- 1 (110,2 => 1)
 ```
 
