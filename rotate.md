@@ -1,6 +1,8 @@
 Rotates bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
+<br>
+
 ```elm
 rotate(x, [n]);
 -- x: an Int

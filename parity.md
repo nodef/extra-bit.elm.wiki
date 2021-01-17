@@ -1,6 +1,8 @@
 Gets n-bit [parity]. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
+<br>
+
 ```elm
 parity(x, [n]);
 -- x: an Int

@@ -2,6 +2,8 @@ Gets a  [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```elm
 get(x, i);
 -- x: an Int

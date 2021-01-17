@@ -2,6 +2,8 @@ Gets bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [get], [getAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```elm
 getAs(x, m);
 -- x: an Int
@@ -32,8 +34,6 @@ getAs(6, 5);
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#get-as
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/get-as
-[:moon:]: https://www.npmjs.com/package/@extra-bit/get-as.min
-[:ledger:]: https://unpkg.com/@extra-bit/get-as/
 [get]: https://github.com/elmw/extra-bit/wiki/get
 [getAs]: https://github.com/elmw/extra-bit/wiki/getAs
 [set]: https://github.com/elmw/extra-bit/wiki/set

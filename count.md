@@ -1,12 +1,12 @@
 Counts bits set. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
+<br>
+
 ```elm
 count x
 -- x: an Int
 ```
-
-<br>
 
 ```elm
 import Bit exposing (..)

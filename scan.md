@@ -1,6 +1,8 @@
 Gets index of first set bit from LSB. [:newspaper:] [:blue_book:]
 > Alternatives: [scan], [scanReverse].
 
+<br>
+
 ```elm
 scan(x);
 -- x: an Int

@@ -1,5 +1,7 @@
 Swaps bit sequences. [:newspaper:] [:blue_book:]
 
+<br>
+
 ```elm
 swap(x, i, j, [n]);
 -- x: an Int

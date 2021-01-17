@@ -2,6 +2,8 @@ Sets a  [:newspaper:] [:blue_book:]
 > Alternatives: [set], [setAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```elm
 set(x, i, [f]);
 -- x: an Int

@@ -1,6 +1,8 @@
 Reverses all bits. [:newspaper:] [:blue_book:]
 > Similar: [rotate], [reverse].
 
+<br>
+
 ```elm
 reverse(x);
 -- x: an Int

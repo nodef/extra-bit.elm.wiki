@@ -1,6 +1,8 @@
 Merges bits as per mask. [:newspaper:] [:blue_book:]
 > Similar: [merge], [interleave].
 
+<br>
+
 ```elm
 merge(x, y, m);
 -- x: first Int

@@ -2,6 +2,8 @@ Toggles bits as per mask. [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```elm
 toggleAs(x, m);
 -- x: an Int
@@ -34,8 +36,6 @@ toggleAs(6, 3);
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#toggle-as
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/toggle-as
-[:moon:]: https://www.npmjs.com/package/@extra-bit/toggle-as.min
-[:ledger:]: https://unpkg.com/@extra-bit/toggle-as/
 [toggle]: https://github.com/elmw/extra-bit/wiki/toggle
 [toggleAs]: https://github.com/elmw/extra-bit/wiki/toggleAs
 [get]: https://github.com/elmw/extra-bit/wiki/get

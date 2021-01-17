@@ -2,6 +2,8 @@ Toggles a  [:newspaper:] [:blue_book:]
 > Alternatives: [toggle], [toggleAs].<br>
 > Similar: [get], [set], [toggle].
 
+<br>
+
 ```elm
 toggle(x, i);
 -- x: an Int
