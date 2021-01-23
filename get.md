@@ -29,12 +29,13 @@ get 6 2
 
 ## References
 
-- [Right-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Right-shift method, Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#get
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/get
+
 [get]: https://github.com/elmw/extra-bit/wiki/get
-[getAs]: https://github.com/elmw/extra-bit/wiki/getAs
 [set]: https://github.com/elmw/extra-bit/wiki/set
 [toggle]: https://github.com/elmw/extra-bit/wiki/toggle
+[getAs]: https://github.com/elmw/extra-bit/wiki/getAs

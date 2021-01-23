@@ -27,11 +27,12 @@ scan 64
 
 ## References
 
-- [Mod37 method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)
+- [Mod37 method, Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ZerosOnRightModLookup)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 - [count-trailing-zeros: @mikolalysenko](https://www.npmjs.com/package/count-trailing-zeros)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#scan
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/scan
+
 [scan]: https://github.com/elmw/extra-bit/wiki/scan
 [scanReverse]: https://github.com/elmw/extra-bit/wiki/scanReverse

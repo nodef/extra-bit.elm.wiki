@@ -29,7 +29,7 @@ swap 0x4AAB 8 0 8
 
 ## References
 
-- [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)
+- [XOR method, Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#SwappingBitsXOR)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#swap
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/swap

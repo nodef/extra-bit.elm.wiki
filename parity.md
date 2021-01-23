@@ -1,4 +1,4 @@
-Get n-bit [parity]. [:newspaper:] [:blue_book:]
+Get n-bit parity. [:newspaper:] [:blue_book:]
 > Similar: [count], [parity].
 
 <br>
@@ -31,10 +31,12 @@ parity 63 4
 
 ## References
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Compute parity in parallel, Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
+- [Parity bit]: https://en.wikipedia.org/wiki/Parity_bit
 
-[parity]: https://en.wikipedia.org/wiki/Parity_bit
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#parity
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/parity
+
 [count]: https://github.com/elmw/extra-bit/wiki/count
+[parity]: https://github.com/elmw/extra-bit/wiki/parity

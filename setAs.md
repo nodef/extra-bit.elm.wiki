@@ -30,12 +30,13 @@ setAs 0x1234 0x430 1
 
 ## References
 
-- [Not method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
+- [Not method, Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ConditionalSetOrClearBitsWithoutBranching)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
-[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#set-as
-[:blue_book:]: https://github.com/elmw/extra-bit/wiki/set-as
-[set]: https://github.com/elmw/extra-bit/wiki/set
-[setAs]: https://github.com/elmw/extra-bit/wiki/setAs
+[:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#setAs
+[:blue_book:]: https://github.com/elmw/extra-bit/wiki/setAs
+
 [get]: https://github.com/elmw/extra-bit/wiki/get
+[set]: https://github.com/elmw/extra-bit/wiki/set
 [toggle]: https://github.com/elmw/extra-bit/wiki/toggle
+[setAs]: https://github.com/elmw/extra-bit/wiki/setAs

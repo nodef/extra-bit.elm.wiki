@@ -27,10 +27,11 @@ reverse 0x1234
 
 ## References
 
-- [Parallel method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
+- [Parallel method, Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#ReverseParallel)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#reverse
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/reverse
+
 [rotate]: https://github.com/elmw/extra-bit/wiki/rotate
 [reverse]: https://github.com/elmw/extra-bit/wiki/reverse

@@ -27,9 +27,10 @@ scanReverse 1
 
 ## References
 
-- [DeBruijn method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
+- [DeBruijn method, Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html#IntegerLogDeBruijn)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#scan-reverse
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/scan-reverse
+
 [scan]: https://github.com/elmw/extra-bit/wiki/scan
 [scanReverse]: https://github.com/elmw/extra-bit/wiki/scanReverse

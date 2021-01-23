@@ -30,12 +30,13 @@ set 6 2 0
 
 ## References
 
-- [Left-shift method: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Left-shift method, Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
 - [bitwise: @FlorianWendelborn](https://www.npmjs.com/package/bitwise)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#set
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/set
-[set]: https://github.com/elmw/extra-bit/wiki/set
-[setAs]: https://github.com/elmw/extra-bit/wiki/setAs
+
 [get]: https://github.com/elmw/extra-bit/wiki/get
+[set]: https://github.com/elmw/extra-bit/wiki/set
 [toggle]: https://github.com/elmw/extra-bit/wiki/toggle
+[setAs]: https://github.com/elmw/extra-bit/wiki/setAs

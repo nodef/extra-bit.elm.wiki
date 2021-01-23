@@ -1,4 +1,4 @@
-[Sign extend] [variable bit-width integer]. [:newspaper:] [:blue_book:]
+Sign extend variable bit-width integer. [:newspaper:] [:blue_book:]
 
 <br>
 
@@ -27,9 +27,9 @@ signExtend 4 3
 
 ## References
 
-- [Bit Twiddling Hacks: By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Bit Twiddling Hacks, By Sean Eron Anderson](https://graphics.stanford.edu/~seander/bithacks.html)
+- [Sign extension](https://en.wikipedia.org/wiki/Sign_extension)
+- [Variable-length quantity](https://en.wikipedia.org/wiki/Variable-length_quantity)
 
-[Sign extend]: https://en.wikipedia.org/wiki/Sign_extension
-[variable bit-width integer]: https://en.wikipedia.org/wiki/Variable-length_quantity
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#sign-extend
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/sign-extend

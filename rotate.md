@@ -26,11 +26,12 @@ rotate 0x11112222 -4
 ## References
 
 - [codezilla: @Asiatik](https://github.com/Asiatik/codezilla/blob/master/Bit%20Algorithms/Rotate%20Bits/C%2B%2B/rotate_bits.cpp)
-- [Rotate bits of an integer: GeeksforGeeks](https://www.geeksforgeeks.org/rotate-bits-of-an-integer/)
-- [Implementing circular shifts: Circular shift](https://en.wikipedia.org/wiki/Circular_shift#Implementing_circular_shifts)
-- [Rotate: Bitwise operation](https://en.wikipedia.org/wiki/Bitwise_operation#Rotate)
+- [Rotate bits of an integer](https://www.geeksforgeeks.org/rotate-bits-of-an-integer/)
+- [Implementing circular shifts, Circular shift](https://en.wikipedia.org/wiki/Circular_shift#Implementing_circular_shifts)
+- [Rotate, Bitwise operation](https://en.wikipedia.org/wiki/Bitwise_operation#Rotate)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#rotate
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/rotate
+
 [rotate]: https://github.com/elmw/extra-bit/wiki/rotate
 [reverse]: https://github.com/elmw/extra-bit/wiki/reverse

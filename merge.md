@@ -29,9 +29,10 @@ merge 0xAAAA 0xBBBB 0x3333
 
 ## References
 
-- [XOR method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
+- [XOR method, Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#MaskedMerge)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#merge
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/merge
+
 [merge]: https://github.com/elmw/extra-bit/wiki/merge
 [interleave]: https://github.com/elmw/extra-bit/wiki/interleave

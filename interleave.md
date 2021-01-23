@@ -29,10 +29,11 @@ interleave 0x1234 0x4321
 
 ## References
 
-- [Binary magic method: Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
+- [Binary magic method, Bit Twiddling Hacks](http://graphics.stanford.edu/~seander/bithacks.html#InterleaveBMN)
 - [bit-twiddle: @mikolalysenko](https://www.npmjs.com/package/bit-twiddle)
 
 [:newspaper:]: https://package.elm-lang.org/packages/elmw/extra-bit/latest/Bit#interleave
 [:blue_book:]: https://github.com/elmw/extra-bit/wiki/interleave
+
 [merge]: https://github.com/elmw/extra-bit/wiki/merge
 [interleave]: https://github.com/elmw/extra-bit/wiki/interleave
