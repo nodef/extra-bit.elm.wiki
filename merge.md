@@ -7,7 +7,7 @@ Merge bits as per mask. [:newspaper:] [:blue_book:]
 merge x y m
 -- x: first Int
 -- y: second Int
--- m: bit mask (0 => from x)
+-- m: bit mask (0 ⇒ from x)
 ```
 
 ```elm

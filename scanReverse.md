@@ -12,13 +12,13 @@ scanReverse x
 import Bit exposing (..)
 
 scanReverse 13
--- 3 (1101 => 3)
+-- 3 (1101 ⇒ 3)
 
 scanReverse 5
--- 2 (101 => 2)
+-- 2 (101 ⇒ 2)
 
 scanReverse 1
--- 0 (1 => 0)
+-- 0 (1 ⇒ 0)
 ```
 
 <br>

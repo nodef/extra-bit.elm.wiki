@@ -14,13 +14,13 @@ swap x i j n
 import Bit exposing (..)
 
 swap 6 1 0 1
--- 5 (110 => 101)
+-- 5 (110 ⇒ 101)
 
 swap 0x1234 8 4 4
--- 4900 (0x1234 => 0x1324)
+-- 4900 (0x1234 ⇒ 0x1324)
 
 swap 0x4AAB 8 0 8
--- 43850 (0x4AAB => 0xAB4A)
+-- 43850 (0x4AAB ⇒ 0xAB4A)
 ```
 
 <br>

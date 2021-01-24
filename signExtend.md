@@ -12,13 +12,13 @@ signExtend x w
 import Bit exposing (..)
 
 signExtend 15 4
--- -1 (1111 => -1)
+-- -1 (1111 ⇒ -1)
 
 signExtend 3 3
--- 3  (011 => 3)
+-- 3  (011 ⇒ 3)
 
 signExtend 4 3
--- -4 (100 => -4)
+-- -4 (100 ⇒ -4)
 ```
 
 <br>
